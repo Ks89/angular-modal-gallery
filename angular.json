@@ -96,17 +96,16 @@
       "prefix": "ks",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/ks89/angular-modal-gallery/ng-package.json"
+            "outputPath": "dist/ks89/angular-modal-gallery",
+            "tsConfig": "projects/ks89/angular-modal-gallery/tsconfig.lib.json"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/ks89/angular-modal-gallery/tsconfig.lib.prod.json"
             },
-            "development": {
-              "tsConfig": "projects/ks89/angular-modal-gallery/tsconfig.lib.json"
-            }
+            "development": {}
           },
           "defaultConfiguration": "production"
         },
