@@ -49,7 +49,7 @@ export class LoadingSpinnerComponent {
    * Object of type `LoadingConfig` exposed to the template.
    * It contains a field to choose a loading spinner.
    */
-  readonly loadingConfig = input<LoadingConfig>();
+  readonly loadingConfig = input<LoadingConfig | null>();
   /**
    * Object of type `AccessibilityConfig` to init custom accessibility features.
    * For instance, it contains titles, alt texts, aria-labels and so on.

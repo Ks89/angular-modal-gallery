@@ -1,8 +1,8 @@
 <div [attr.aria-label]="accessibilityConfig()?.loadingSpinnerAriaLabel"
-     [title]="$safeNavigationMigration(accessibilityConfig()?.loadingSpinnerTitle)">
+     [title]="(accessibilityConfig()?.loadingSpinnerTitle ?? null)">
 
   @if (loadingConfig()) {
-    @switch ($safeNavigationMigration(loadingConfig()?.type)) {
+    @switch ((loadingConfig()?.type ?? null)) {
       @case (loadingStandard) {
         <div class="cssload-loader">
           <div class="cssload-inner cssload-one"></div>

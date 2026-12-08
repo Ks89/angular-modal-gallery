@@ -30,7 +30,7 @@ import { SafeResourceUrl } from '@angular/platform-browser';
  */
 @Directive({ selector: '[ksFallbackImage]' })
 export class FallbackImageDirective {
-  readonly fallbackImg = input<string | SafeResourceUrl>();
+  readonly fallbackImg = input<string | SafeResourceUrl | null>();
 
   readonly fallbackApplied = output<boolean>();
 

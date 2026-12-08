@@ -33,7 +33,7 @@ export class SizeDirective implements OnInit, OnChanges {
   /**
    * Object of type `Size` to resize the element.
    */
-  readonly sizeConfig = input<Size>();
+  readonly sizeConfig = input<{ [K in keyof Size]: Size[K] | null }>();
 
   private renderer: Renderer2 = inject(Renderer2);
   private el: ElementRef = inject(ElementRef);

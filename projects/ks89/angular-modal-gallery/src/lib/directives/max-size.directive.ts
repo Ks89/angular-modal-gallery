@@ -33,7 +33,7 @@ export class MaxSizeDirective implements OnInit, OnChanges {
   /**
    * Object of type `MaxSize` to resize the element.
    */
-  readonly maxSizeConfig = input<MaxSize>();
+  readonly maxSizeConfig = input<{ [K in keyof MaxSize]: MaxSize[K] | null }>();
 
   private renderer: Renderer2 = inject(Renderer2);
   private el: ElementRef = inject(ElementRef);

@@ -33,7 +33,7 @@ export class DescriptionDirective implements OnInit, OnChanges {
   /**
    * Object of type `Description` to resize the element.
    */
-  readonly description = input<Description>();
+  readonly description = input<Description | null>();
 
   private renderer: Renderer2 = inject(Renderer2);
   private el: ElementRef = inject(ElementRef);
